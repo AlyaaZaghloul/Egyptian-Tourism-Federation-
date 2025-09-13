@@ -1,0 +1,63 @@
+.room-container {
+  min-height: 20px;  
+  padding: 80px;
+  background-image: url('/public/ro.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-top: -90px;
+}
+
+h1 {
+  font-size: 40px;
+  color:orange;
+  padding: 10px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.room-title {
+  margin-bottom: 20px;
+}
+
+.room-details {
+  color: #f5fcf9;
+  font-size: 20px;
+  text-align: center;
+}
+
+.room-info {
+  margin-top: 20px;
+  padding: 10px;
+  border: 10px solid orange;
+  position: relative;
+}
+
+.room-map,
+.room-facebook {
+  margin-top: 400px;
+  width: 48%;
+}
+
+.room-map a,
+.room-facebook a {
+  text-decoration: none;
+  color: #0f0f0f;
+  font-weight: bold;
+  background-color: #f1f1f1;
+  padding: 10px;
+  border-radius: 5px;
+  display: block;
+  text-align: center;
+}
+
+.room-map a:hover,
+.room-facebook a:hover {
+  background-color: #f9f9f9;
+  color: orange;
+}
+
+.room-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}

@@ -1,0 +1,42 @@
+.logo{
+    padding-right: 20px;
+    
+}
+
+.me-auto{
+    
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.navbar {
+  background-color: transparent !important;
+  position: absolute;
+  width: 100%;
+  z-index: 999;
+  font-size: 18px;
+  font-weight: bold;
+}
+.transparent-navbar {
+  background-color: transparent !important;
+  box-shadow: none;
+  border: none;
+}
+.navbar .nav-link {
+  color: #ffffff !important;  
+}
+
+/* علشان يتغير اللون لما تحطي الماوس عليه */
+.navbar .nav-link:hover {
+  color: #ffd700 !important;  /* لون مختلف عند الـ hover */
+}
+
+/* لو فيه Dropdown */
+.navbar .dropdown-item {
+  color: #615e5e !important;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: #1d1b1b !important;
+  color: #d2df8a !important;
+}

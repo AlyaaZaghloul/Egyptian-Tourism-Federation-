@@ -1,0 +1,31 @@
+/* الجورنال كاردز */
+.journal-list-container {
+  display: flex;
+  flex-wrap: wrap;  /* الكروت هتكون في صفوف */
+  justify-content: space-between; /* هتوزع الكروت بالتساوي */
+  gap: 20px;  /* المسافة بين الكروت */
+}
+
+.journal-card-container {
+  width: 100%; /* خلي الكارد يتوزع على العرض */
+  max-width: 350px; /* الحد الأقصى للعرض */
+  height: 100%;  /* خلي الارتفاع يضبط نفسه مع المحتوى */
+}
+
+.journal img {
+  width: 100%;   /* خلي الصورة تغطي العرض بالكامل */
+  height: 150px;  /* تحديد ارتفاع مناسب للصورة */
+  object-fit: cover;  /* عشان الصورة تغطي المساحة كلها بدون تشويه */
+}
+
+.card-body .title {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 600;
+}
+
+.overview {
+  font-weight: 500;
+  font-size: large;
+  color: rgb(0, 0, 0);
+}
+

@@ -1,0 +1,31 @@
+.side-bar{
+    float: right;
+}
+.navbar {
+  background-color: rgba(0, 0, 0, 0.5); /* اللون الأسود مع شفافية 50% */
+}
+.hr{
+    width: 150px;
+}
+.home-hero {
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  position: relative;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 20px;
+  margin-top: -90px;
+}
+.journal-list-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 كروت في السطر */
+  gap: 20px; /* المسافة بين الكروت */
+  padding: 20px;
+}
+
+

@@ -1,0 +1,28 @@
+.journal-image{
+    width: 90%;
+    border-radius: 10px;
+    height: 300px;
+}
+
+.col-9 p{
+    font-weight: 500;
+}
+
+.category{
+    color: #6b6363;
+    font-weight: 500;
+    font-size: 15px;
+    margin: 15px 0px;
+}
+
+.date{
+    font-weight: 650;
+    font-size: 15px;
+    margin: 15px 0px;
+}
+
+.col-9 .btn{
+    font-size: large;
+    font-weight: 500;
+    background-color: rgb(5, 37, 54);
+}
